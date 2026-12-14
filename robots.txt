@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guochenyue2000-prog.github.io/sitemap.xml
+Sitemap: https://guo-chenyue.github.io/sitemap.xml
